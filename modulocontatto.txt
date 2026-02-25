@@ -1,0 +1,56 @@
+
+------------------------------
+<strong>Nome:</strong> Rino
+<strong>Cognome:</strong>: San
+<strong>E-Mail:</strong> rinosan76@gmail.com
+<strong>Telefono:</strong> 0121202020
+<strong>Argomento:</strong> Informazioni
+<strong>Oggetto:</strong> prova
+<strong>Testo:</strong>
+Testo di richiesta informazioni
+
+------------------------------
+------------------------------
+<strong>Nome:</strong> Rino
+<strong>Cognome:</strong>: San
+<strong>E-Mail:</strong> rinosan76@gmail.com
+<strong>Telefono:</strong> 0121202020
+<strong>Argomento:</strong> Informazioni
+<strong>Oggetto:</strong> prova
+<strong>Testo:</strong>
+xxxxxxxxxxx
+
+------------------------------
+------------------------------
+<strong>Nome:</strong> Danilo
+<strong>Cognome:</strong>: Chiera
+<strong>E-Mail:</strong> nojnoinjno@yahoo.ul
+<strong>Telefono:</strong> 1234567890'
+<strong>Argomento:</strong> Informazioni
+<strong>Oggetto:</strong> dwqpkpqwksqwpkdq
+<strong>Testo:</strong>
+wsdlkmqwkdqw
+
+------------------------------
+------------------------------
+<strong>Nome:</strong> geshrfsd
+<strong>Cognome:</strong>: gseg,es
+<strong>E-Mail:</strong> dany94star@yahoo.it
+<strong>Telefono:</strong> 1234567890
+<strong>Argomento:</strong> Assistenza
+<strong>Oggetto:</strong> ceqwdqw
+<strong>Testo:</strong>
+cewojfdpwejkfpoqwjkeeee
+
+------------------------------
+------------------------------
+<strong>Nome:</strong> geshrfsd
+<strong>Cognome:</strong>: gseg,es
+<strong>E-Mail:</strong> dany94star@yahoo.it
+<strong>Telefono:</strong> 1234567890
+<strong>Argomento:</strong> Assistenza
+<strong>Oggetto:</strong> ceqwdqw
+<strong>Testo:</strong>
+cewojfdpwejkfpoqwjkeeee
+
+------------------------------
